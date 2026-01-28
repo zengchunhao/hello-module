@@ -1,4 +1,4 @@
-package hello_module
+package hello
 
 func HelloModule() string {
 	return "Hello Of Module"
