@@ -1,5 +1,5 @@
 package one
 
-func helloOne() string {
+func HelloOne() string {
 	return "Hello Of One"
 }
